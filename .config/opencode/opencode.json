@@ -3,7 +3,8 @@
   "update": "disable",
   "plugins": [
     "-opencode.tools",
-    "-opencode.fork-notice"
+    "-opencode.fork-notice",
+    "./plugins/tmux"
   ],
   "agents": {
     "build": {
