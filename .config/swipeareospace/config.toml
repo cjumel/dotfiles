@@ -1,0 +1,12 @@
+# Horizontal swipe
+fingers = "Four"
+skip-empty = true
+
+# Workspace overview
+swipeUpFingers = "Four"
+swipeUpOverview = true # Contrary to what the doc says, seems to be required
+
+# Keyboard shortcuts
+nextWorkspaceShortcut = "cmd+alt+ctrl+n"
+prevWorkspaceShortcut = "cmd+alt+ctrl+p"
+toggleOverviewShortcut = "cmd+alt+ctrl+w" # Like "workspaces"
