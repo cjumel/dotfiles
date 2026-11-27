@@ -5,6 +5,7 @@
 ^/\.rtk$
 
 # Documentation
+^/AGENTS\.md$
 ^/MACOS\.md$
 ^/README\.md$
 ^/TOOLS\.md$
