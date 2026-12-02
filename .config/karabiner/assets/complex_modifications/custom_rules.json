@@ -61,15 +61,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "left_command",
-              "halt": true
+              "key_code": "left_command"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "f",
-                "halt": true
+                "key_code": "f"
               }
             ]
           }
@@ -92,15 +90,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "left_option",
-              "halt": true
+              "key_code": "left_option"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "d",
-                "halt": true
+                "key_code": "d"
               }
             ]
           }
@@ -123,15 +119,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "left_control",
-              "halt": true
+              "key_code": "left_control"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "s",
-                "halt": true
+                "key_code": "s"
               }
             ]
           }
@@ -154,15 +148,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "left_shift",
-              "halt": true
+              "key_code": "left_shift"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "a",
-                "halt": true
+                "key_code": "a"
               }
             ]
           }
@@ -189,15 +181,13 @@
               "modifiers": [
                 "left_option",
                 "left_control"
-              ],
-              "halt": true
+              ]
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "g",
-                "halt": true
+                "key_code": "g"
               }
             ]
           }
@@ -220,15 +210,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "right_command",
-              "halt": true
+              "key_code": "right_command"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "j",
-                "halt": true
+                "key_code": "j"
               }
             ]
           }
@@ -251,15 +239,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "right_option",
-              "halt": true
+              "key_code": "right_option"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "k",
-                "halt": true
+                "key_code": "k"
               }
             ]
           }
@@ -282,15 +268,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "right_control",
-              "halt": true
+              "key_code": "right_control"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "l",
-                "halt": true
+                "key_code": "l"
               }
             ]
           }
@@ -313,15 +297,13 @@
           ],
           "to_if_held_down": [
             {
-              "key_code": "right_shift",
-              "halt": true
+              "key_code": "right_shift"
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "semicolon",
-                "halt": true
+                "key_code": "semicolon"
               }
             ]
           }
@@ -348,15 +330,13 @@
               "modifiers": [
                 "right_option",
                 "right_control"
-              ],
-              "halt": true
+              ]
             }
           ],
           "to_delayed_action": {
             "to_if_canceled": [
               {
-                "key_code": "h",
-                "halt": true
+                "key_code": "h"
               }
             ]
           }
