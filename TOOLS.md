@@ -264,6 +264,51 @@ opencode service set disabled true # Disable always-on background service
 rtk init -g --opencode # Setup rtk for opencode
 ```
 
+#### Local configuration
+
+I keep model-, provider-, and machine-specific settings in a non-versioned `~/opencode.jsonc`,
+automatically merged with the global configuration. Here's its typical content example:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "plan": {
+      "model": "<provider>/<strong-model>"
+    },
+    "compaction": {
+      "model": "<provider>/<strong-model>"
+    },
+    "build": {
+      "model": "<provider>/<balanced-model>"
+    },
+    "general": {
+      "model": "<provider>/<balanced-model>"
+    },
+    "explore": {
+      "model": "<provider>/<fast-model>"
+    },
+    "title": {
+      "model": "<provider>/<fast-model>"
+    },
+    "summary": {
+      "model": "<provider>/<fast-model>"
+    }
+  },
+  "providers": {
+    "google-vertex": {
+      "settings": {
+        "project": "<your-project-id>",
+        "location": "global"
+      }
+    }
+  }
+}
+```
+
+Vertex also requires Application Default Credentials, which can be set up with
+`gcloud auth application-default login`.
+
 #### Local plugin development
 
 The local OpenCode tmux plugin has its own TypeScript development environment so editors can resolve
