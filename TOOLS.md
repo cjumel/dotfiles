@@ -317,14 +317,14 @@ only when editing the plugin. After linking the dotfiles, install its dependenci
 
 ```bash
 cd .config/opencode/plugins/tmux
-npm ci
+npm install --ignore-scripts
 npm run typecheck
 npm audit --omit=dev
 ```
 
 The development dependencies are pinned to the installed OpenCode version. After upgrading
-OpenCode, update the plugin development dependencies to the matching release and regenerate the
-lockfile with `npm install`.
+OpenCode, update the plugin development dependencies to the matching release and run `npm install
+--ignore-scripts` again.
 
 ### [Poetry](https://python-poetry.org/)
 

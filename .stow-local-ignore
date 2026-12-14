@@ -13,3 +13,4 @@ vimiumrc\.vim$
 
 # Development dependencies
 node_modules
+package-lock\.json$
