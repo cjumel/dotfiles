@@ -8,9 +8,11 @@
     "sound": true
   },
   "session": {
-    "verbosity": "medium"
+    "verbosity": "medium",
+    "sidebar": "hide"
   },
   "keybinds": {
+    "session.sidebar.toggle": false,
     "command.palette.show": "<leader>ctrl+p",
     "prompt.editor": "<leader>ctrl+e",
     "session.tab.next": "alt+tab",
